@@ -1,0 +1,22 @@
+streamlit>=1.32,<2.0
+opencv-python>=4.8,<5.0
+numpy>=1.24,<3.0
+pandas>=2.0,<3.0
+scipy>=1.10,<2.0
+soundfile>=0.12,<1.0
+librosa>=0.10,<1.0
+matplotlib>=3.7,<4.0
+Pillow>=10.0,<12.0
+# Optional higher-quality face detector; OpenCV Haar is used automatically if absent.
+# Install separately on supported Python versions: pip install mediapipe
+pytest>=7.4,<9.0
+
+reportlab>=4.0,<5.0
+
+# Browser-based live webcam streaming in the Streamlit dashboard.
+streamlit-webrtc>=0.47,<1.0
+av>=12,<16
+
+# Browser webcam streaming inside Streamlit
+streamlit-webrtc>=0.47,<1.0
+av>=12,<16
